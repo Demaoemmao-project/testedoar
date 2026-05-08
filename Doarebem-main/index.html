@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DoareBem | Transforme Vidas</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Doare<span>Bem</span></div>
+  <nav>
+    <a href="#como-ajudar">Como ajudar</a>
+    <a href="#descubra">Descubra ONGs</a>
+    <a href="#cadastre-sua-ong">Cadastre sua ONG</a>
+    <a href="login.html">Minha conta</a>
+    <a href="login.html?mode=register" class="btn">Criar conta</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Transforme vidas com um simples gesto </h1>
+    <p>Conectamos corações generosos a causas que precisam de apoio.</p>
+    <a href="#descubra" class="btn-primary">Explorar Causas</a>
+  </div>
+</section>
+
+<section id="historias" class="section">
+  <h2>Histórias que inspiram</h2>
+  <div class="card-container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=400&q=80" alt="Doação de alimentos">
+      <div class="card-info">
+        <h3>Prato Cheio</h3>
+        <p>Graças às doações, mais de 200 famílias receberam cestas básicas este mês no sertão.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=400&q=80" alt="Crianças estudando">
+      <div class="card-info">
+        <h3>Futuro Brilhante</h3>
+        <p>O projeto de reforço escolar agora conta com novos tablets e livros para 50 crianças.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=400&q=80" alt="Reforma de abrigo">
+      <div class="card-info">
+        <h3>Abrigo Pet</h3>
+        <p>A reforma do gatil foi concluída! Agora nossos gatinhos têm um espaço térmico e seguro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como-ajudar" class="section gray">
+  <h2>Como ajudar</h2>
+  <div class="ajuda-content">
+    <p>Ajudar é mais fácil do que você imagina. Você pode contribuir com <strong>doações financeiras</strong>, <strong>trabalho voluntário</strong> ou doando <strong>itens específicos</strong> (roupas, alimentos, ração) diretamente para as instituições listadas em nossa plataforma.</p>
+    <p>Escolha uma causa, clique em "Doar" e siga as instruções da ONG selecionada.</p>
+  </div>
+</section>
+
+<section id="descubra" class="section dark">
+  <h2>Descubra ONGs</h2>
+  <p>Encontre instituições sérias perto de você ou por categoria de atuação.</p>
+  <div class="filtros">
+    <span class="tag">Educação</span>
+    <span class="tag">Meio Ambiente</span>
+    <span class="tag">Causa Animal</span>
+    <span class="tag">Saúde</span>
+  </div>
+</section>
+
+<section id="cadastre-sua-ong" class="section">
+  <h2>Cadastre sua ONG</h2>
+  <div class="passos">
+    <div class="passo">
+      <div class="numero">1</div>
+      <p>Crie o perfil da sua instituição com fotos e dados oficiais.</p>
+    </div>
+    <div class="passo">
+      <div class="numero">2</div>
+      <p>Publique suas campanhas e metas de arrecadação.</p>
+    </div>
+    <div class="passo">
+      <div class="numero">3</div>
+      <p>Receba apoio de doadores de todo o Brasil diretamente.</p>
+    </div>
+  </div>
+  <a href="cadastro-ong.html" class="btn-outline">Começar Cadastro</a>
+</section>
+
+<div id="chat-toggle">💬</div>
+<div id="chatbot">
+  <div id="chat-header">Ajuda 🤖</div>
+  <div id="chat-body"></div>
+  <div class="chat-footer">
+    <input id="chat-input" placeholder="Digite sua dúvida...">
+  </div>
+</div>
+
+<script src="bot.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DoareBem - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="page-home"> <header class="navbar">
+  <div class="logo">Doare<span>Bem</span></div>
+  <div class="header-right">
+    <div class="mini-profile">
+      <img src="https://via.placeholder.com/35" alt="Avatar" id="user-avatar-nav">
+      <span id="user-name-nav">Meu Perfil</span>
+    </div>
+    <button class="btn-logout" onclick="doLogout()">Sair</button>
+  </div>
+</header>
+
+<main class="dashboard-container">
+  
+  <section class="main-content">
+    <div class="form-box">
+      <h2>Nova Doação</h2>
+      <div class="form-grid">
+        <input id="don-title" placeholder="O que você quer doar?">
+        <textarea id="don-desc" placeholder="Descreva o item e o estado de conservação..."></textarea>
+        <div class="form-row">
+          <select id="bairro">
+            <option disabled selected>Selecione o Bairro</option>
+            <option>Centro</option>
+            <option>Cidade Nova</option>
+            <option>Alvorada</option>
+            <option>Ponta Negra</option>
+          </select>
+          <input type="file" id="image" class="file-input">
+        </div>
+        <button class="btn-publish" onclick="submitDonation()">Publicar Doação</button>
+      </div>
+    </div>
+
+    <div class="feed-section">
+      <h2>Doações Recentes</h2>
+      <div id="donations-list"></div>
+    </div>
+  </section>
+
+  <aside class="sidebar">
+    
+    <div class="profile-card" id="profile-container">
+      <div class="profile-header-card">
+        <div class="avatar-wrapper">
+          <img src="https://via.placeholder.com/80" alt="Foto de Perfil" class="profile-img" id="profile-pic-display">
+          <label for="profile-pic-input" class="change-photo-btn" id="change-photo-btn" style="display:none;">📷</label>
+          <input type="file" id="profile-pic-input" style="display:none;" accept="image/*">
+        </div>
+
+        <h3 id="profile-name-display">Carregando...</h3>
+        <input type="text" id="profile-name-input" class="edit-input" style="display:none;">
+
+        <p id="profile-email-display">email@exemplo.com</p>
+        <input type="email" id="profile-email-input" class="edit-input" style="display:none;">
+      </div>
+
+      <div class="profile-stats">
+        <span><strong id="stats-donations">0</strong> Doações</span>
+        <span><strong id="stats-points">0</strong> Pontos</span>
+      </div>
+
+      <button class="btn-edit-profile" id="edit-profile-btn">Editar Perfil</button>
+      <button class="btn-publish" id="save-profile-btn" style="display:none; width: 100%; margin-top: 10px;">Salvar</button>
+    </div>
+
+    <div class="filter-box">
+      <h3>Filtrar por Região</h3>
+      <select id="filter" onchange="load()">
+        <option value="">Todos os Bairros</option>
+        <option>Centro</option>
+        <option>Cidade Nova</option>
+        <option>Alvorada</option>
+      </select>
+    </div>
+
+    <div class="chat-card">
+      <h3>Chat da Comunidade</h3>
+      <div id="chat-box" class="chat-messages"></div>
+      <div class="chat-input-group">
+        <input id="msg" placeholder="Diga algo...">
+        <button onclick="send()">➤</button>
+      </div>
+    </div>
+
+  </aside>
+</main>
+
+<script src="https://maps.googleapis.com/maps/api/js?key=SUA_API_KEY"></script>
+<script type="module" src="app.js"></script>
+<script type="module" src="chat.js"></script>
+<script type="module" src="auth.js"></script>
+
+</body>
+</html>

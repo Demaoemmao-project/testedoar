@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-box">
+
+  <div class="tabs">
+    <button onclick="showLogin()">Entrar</button>
+    <button onclick="showRegister()">Criar conta</button>
+  </div>
+
+  <div id="login-box">
+    <h2>Entrar</h2>
+    <input id="login-email" placeholder="Email">
+    <input id="login-pass" type="password" placeholder="Senha">
+    <button onclick="doLogin()">Entrar</button>
+  </div>
+
+  <div id="register-box" style="display:none;">
+    <h2>Criar conta</h2>
+    <input id="reg-email" placeholder="Email">
+    <input id="reg-pass" type="password" placeholder="Senha">
+    <button onclick="doRegister()">Cadastrar</button>
+  </div>
+
+</div>
+
+<script type="module" src="auth.js"></script>
+<script>
+const params = new URLSearchParams(window.location.search);
+const mode = params.get("mode");
+
+if (mode === "register") {
+  document.getElementById("login-box").style.display = "none";
+  document.getElementById("register-box").style.display = "block";
+}
+</script>
+</body>
+</html>
